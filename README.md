@@ -6,16 +6,16 @@ Dengan memperhatikan lokasi episenter dan kedalaman hiposenternya, gempa bumi ya
 
 Berdasarkan laporan masyarakat gempa bumi ini dirasakan dengan skala intensitas:
 
-    IV MMI ( Bila pada siang hari dirasakan oleh orang banyak dalam rumah ) di Trenggalek,Tulungagung, Malang, Madiun, Jember, Pacitan, dan Nganjuk.
-    III MMI ( Getaran dirasakan nyata dalam rumah. Terasa getaran seakan-akan ada truk berlalu ) di Banyuwangi, Kota Denpasar, Kuta, Badung, Gianyar, Karangasem, Waingapu, Bantul, Sleman, Mataram, Lombok Barat, Wonigiri, Blora, Batang, Temanggung, dan Purbalingga.
-    II MMI ( Getaran dirasakan oleh beberapa orang, benda-benda ringan yang digantung bergoyang ) di Pasuruan, Lombok Timur, Lombok Tengah, Lombok Utara, Sumbawa, dan Sumbawa Barat
+- IV MMI ( Bila pada siang hari dirasakan oleh orang banyak dalam rumah ) di Trenggalek,Tulungagung, Malang, Madiun, Jember, Pacitan, dan Nganjuk.
+- III MMI ( Getaran dirasakan nyata dalam rumah. Terasa getaran seakan-akan ada truk berlalu ) di Banyuwangi, Kota Denpasar, Kuta, Badung, Gianyar, Karangasem, Waingapu, Bantul, Sleman, Mataram, Lombok Barat, Wonigiri, Blora, Batang, Temanggung, dan Purbalingga.
+- II MMI ( Getaran dirasakan oleh beberapa orang, benda-benda ringan yang digantung bergoyang ) di Pasuruan, Lombok Timur, Lombok Tengah, Lombok Utara, Sumbawa, dan Sumbawa Barat
 
 Hingga pukul 09.35 WIB, hasil monitoring BMKG belum menunjukkan adanya aktivitas gempa bumi susulan ( aftershock ).
 
 BMKG akan terus memonitor aktivitas gempa bumi susulan serta menyampaikan pemutakhiran informasi kepada stakeholder dan masyarakat. Himbauan kepada masyarakat:
 
-    Tetap tenang dan tidak terpengaruh oleh isu yang tidak dapat dipertanggungjawabkan kebenarannya.
-    Menghindari dari bangunan yang retak atau rusak diakibatkan oleh gempa bumi.
+1. Tetap tenang dan tidak terpengaruh oleh isu yang tidak dapat dipertanggungjawabkan kebenarannya.
+2. Menghindari dari bangunan yang retak atau rusak diakibatkan oleh gempa bumi.
 
 Pastikan informasi resmi hanya bersumber dari BMKG yang disebarkan melalui kanal komunikasi resmi yang telah terverifikasi (Instagram/Twitter @infoBMKG), website (http://www.bmkg.go.id atau https://inatews.bmkg.go.id/web/detail?name=20261231091931&day=578), telegram channel (https://t.me/InaTEWS_BMKG) atau melalui Mobile Apps (IOS dan Android): wrs-bmkg atau infobmkg.*
  
